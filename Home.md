@@ -22,7 +22,7 @@ python-django https://www.indeed.com/jobs?q=python+django&l=united+states https:
 
 python-pandas https://www.indeed.com/jobs?q=python+pandas&l=united+states https://resumes.indeed.com/search?q=python+pandas&l=united+states&Job+title=jt&Skills=skills&searchFields=jt%2Cskills
 
-ruby-rails https://www.indeed.com/q-ruby-rails-l-united-states-jobs.html https://resumes.indeed.com/search?q=ruby+rails&l=united+states&Job+title=jt&Skills=skills&searchFields=jt%2Cskills
+ruby-rails https://www.indeed.com/jobs?q=ruby+rails&l=united+states https://resumes.indeed.com/search?q=ruby+rails&l=united+states&Job+title=jt&Skills=skills&searchFields=jt%2Cskills
 
 swift-ios https://www.indeed.com/jobs?q=swift+ios&l=united+states https://resumes.indeed.com/search?q=swift+ios&l=united+states&Job+title=jt&Skills=skills&searchFields=jt%2Cskills
 
