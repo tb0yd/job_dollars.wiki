@@ -1,28 +1,21 @@
 ## Indeed links
 
-csharp-dotnet https://www.indeed.com/jobs?q=c%23+.net&l=united+states https://resumes.indeed.com/search?l=united%20states&q=c%23%20.net&searchFields=jt%2Cskills
+iOS https://www.indeed.com/jobs?q=iOS&l=united+states https://resumes.indeed.com/search?l=united%20states&q=iOS&searchFields=jt%2Cskills
 
-elixir-phoenix https://www.indeed.com/jobs?q=elixir+phoenix&l=united+states https://resumes.indeed.com/search?q=elixir+phoenix&l=united+states&Job+title=jt&Skills=skills&searchFields=jt%2Cskills
+Objective-C https://www.indeed.com/jobs?q=Objective-C&l=united+states https://resumes.indeed.com/search?l=united%20states&q=Objective-C&searchFields=jt%2Cskills
 
-java-android https://www.indeed.com/jobs?q=java+android&l=united+states https://resumes.indeed.com/search?q=java+android&l=united+states&Job+title=jt&Skills=skills&searchFields=jt%2Cskills
+JavaScript https://www.indeed.com/jobs?q=JavaScript&l=united+states https://resumes.indeed.com/search?q=JavaScript&l=united+states&searchFields=jt%2Cskills
 
-java-j2ee https://www.indeed.com/jobs?q=java+j2ee&l=united+states https://resumes.indeed.com/search?q=java+j2ee&l=united+states&Job+title=jt&Skills=skills&searchFields=jt%2Cskills
+PHP https://www.indeed.com/jobs?q=PHP&l=united+states https://resumes.indeed.com/search?q=PHP&l=united+states&searchFields=jt%2Cskills
 
-java-swing https://www.indeed.com/jobs?q=java+swing&l=united+states https://resumes.indeed.com/search?q=java+j2ee&l=united+states&Job+title=jt&Skills=skills&searchFields=jt%2Cskills
+SQL https://www.indeed.com/jobs?q=SQL&l=united+states https://resumes.indeed.com/search?q=SQL&l=united+states&searchFields=jt%2Cskills
 
-javascript-angular https://www.indeed.com/jobs?q=javascript+angular&l=united+states https://resumes.indeed.com/search?q=javascript+angular&l=united+states&Job+title=jt&Skills=skills&searchFields=jt%2Cskills
+WordPress https://www.indeed.com/jobs?q=WordPress&l=united+states https://resumes.indeed.com/search?l=united%20states&q=WordPress&searchFields=jt%2Cskills
 
-javascript-jquery https://www.indeed.com/jobs?q=javascript+jquery&l=united+states https://resumes.indeed.com/search?q=javascript+jquery&l=united+states&Job+title=jt&Skills=skills&searchFields=jt%2Cskills
+Android https://www.indeed.com/jobs?q=Android&l=united+states https://resumes.indeed.com/search?l=united%20states&q=Android&searchFields=jt%2Cskills
 
-javascript-react https://www.indeed.com/jobs?q=javascript+react&l=united+states https://resumes.indeed.com/search?q=javascript+react&l=united+states&Job+title=jt&Skills=skills&searchFields=jt%2Cskills
+Cordova https://www.indeed.com/jobs?q=Cordova&l=united+states https://resumes.indeed.com/search?q=Cordova&l=united+states&searchFields=jt%2Cskills
 
-php-wordpress https://www.indeed.com/jobs?q=php+wordpress&l=united+states https://resumes.indeed.com/search?q=php+wordpress&l=united+states&Job+title=jt&Skills=skills&searchFields=jt%2Cskills
+MongoDB https://www.indeed.com/jobs?q=MongoDB&l=united+states https://resumes.indeed.com/search?q=MongoDB&l=united+states&searchFields=jt%2Cskills
 
-python-django https://www.indeed.com/jobs?q=python+django&l=united+states https://resumes.indeed.com/search?q=python+django&l=united+states&Job+title=jt&Skills=skills&searchFields=jt%2Cskills
-
-python-pandas https://www.indeed.com/jobs?q=python+pandas&l=united+states https://resumes.indeed.com/search?q=python+pandas&l=united+states&Job+title=jt&Skills=skills&searchFields=jt%2Cskills
-
-ruby-rails https://www.indeed.com/jobs?q=ruby+rails&l=united+states https://resumes.indeed.com/search?q=ruby+rails&l=united+states&Job+title=jt&Skills=skills&searchFields=jt%2Cskills
-
-swift-ios https://www.indeed.com/jobs?q=swift+ios&l=united+states https://resumes.indeed.com/search?q=swift+ios&l=united+states&Job+title=jt&Skills=skills&searchFields=jt%2Cskills
-
+C# https://www.indeed.com/jobs?q=C#&l=united+states https://resumes.indeed.com/search?q=C#&l=united+states&searchFields=jt%2Cskills
