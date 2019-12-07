@@ -26,7 +26,7 @@ Dart https://www.indeed.com/jobs?q=Dart&l=united+states https://resumes.indeed.c
 
 Java https://www.indeed.com/jobs?q=Java+developer&l=united+states https://resumes.indeed.com/search?l=united%20states&q=Java+developer&searchFields=jt%2Cskills
 
-LAMP https://www.indeed.com/jobs?q=LAMP&l=united+states https://resumes.indeed.com/search?q=LAMP&l=united+states&searchFields=jt%2Cskills
+LAMP https://www.indeed.com/jobs?q=LAMP+developer&l=united+states https://resumes.indeed.com/search?q=LAMP+developer&l=united+states&searchFields=jt%2Cskills
 
 SQLServer https://www.indeed.com/jobs?q="SQL+Server"&l=united+states https://resumes.indeed.com/search?q="SQL+Server"&l=united+states&searchFields=jt%2Cskills
 
@@ -84,6 +84,6 @@ R https://www.indeed.com/jobs?q=R+developer&l=united+states https://resumes.inde
 
 Clojure https://www.indeed.com/jobs?q=Clojure&l=united+states https://resumes.indeed.com/search?q=Clojure&l=united+states&searchFields=jt%2Cskills
 
-Rust https://www.indeed.com/jobs?q=Rust&l=united+states https://resumes.indeed.com/search?q=Rust&l=united+states&searchFields=jt%2Cskills
+Rust https://www.indeed.com/jobs?q=Rust+developer&l=united+states https://resumes.indeed.com/search?q=Rust+developer&l=united+states&searchFields=jt%2Cskills
 
 Matlab https://www.indeed.com/jobs?q=Matlab&l=united+states https://resumes.indeed.com/search?q=Matlab&l=united+states&searchFields=jt%2Cskills
