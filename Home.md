@@ -87,3 +87,5 @@ Clojure https://www.indeed.com/jobs?q=Clojure+developer&l=united+states https://
 Rust https://www.indeed.com/jobs?q=Rust+developer&l=united+states https://resumes.indeed.com/search?q=Rust+developer&l=united+states&searchFields=jt%2Cskills
 
 Matlab https://www.indeed.com/jobs?q=Matlab+developer&l=united+states https://resumes.indeed.com/search?q=Matlab+developer&l=united+states&searchFields=jt%2Cskills
+
+Python https://www.indeed.com/jobs?q=Python+developer&l=united+states https://resumes.indeed.com/search?q=Python+developer&l=united+states&searchFields=jt%2Cskills
